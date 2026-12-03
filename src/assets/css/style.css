@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+* {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+@font-face {
+    font-family: Vazirmatn-Regular;
+    src: url(../fonts/vazirmatn/Vazirmatn-Regular.woff2);
+}
+
+@font-face {
+    font-family: Vazirmatn-Medium;
+    src: url(../fonts/vazirmatn/Vazirmatn-Medium.woff2);
+}
+@font-face {
+    font-family: PoppinsLatin-Bold;
+    src: url(../fonts/poppins/PoppinsLatin-Bold.otf);
+}
+.progress-ring {
+    transition: stroke-dashoffset 1.5s ease;
+}
+@theme {
+    --color-main-color: #261D32;
+    --color-header-color: #211B2B;
+    --color-white-text: #FFFFFF;
+    --color-gray-text: #A9A0BA;
+    --color-menue-color: #21172E;
+    --color-header-text: #E8E3F0;
+    --color-header-text-hover: #C1B3FA;
+    --color-normal-background-color: #302340;
+    --color-line-color: #4A3B5C;
+    --color-secondary-color: #C1B3FA;
+    --font-normal-text: Vazirmatn-Regular;
+    --font-semi-bold-text: Vazirmatn-Medium;
+    --color-pale-purple: #211b2b80;
+    --color-git-hover: #F05032;
+    --color-telegram-hover: #26A5E4;
+    --color-linkdin-hover: #0A66C2;
+    --font-english-bold-text: PoppinsLatin-Bold;
+    --color-language-botton: #302340;
+}
